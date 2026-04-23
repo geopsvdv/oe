@@ -1,7 +1,7 @@
 
 ![vanilla](https://i.imgur.com/6RsLZyI.jpg)
 
-# sushi
+# wakaba
 
 
 > I’m a lucky cat from the far far east
