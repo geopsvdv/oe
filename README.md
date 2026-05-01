@@ -1,7 +1,7 @@
 
 ![vanilla](https://i.imgur.com/6RsLZyI.jpg)
 
-# enigma
+# Dynmap
 
 
 > I’m a lucky cat from the far far east
